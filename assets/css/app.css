@@ -184,3 +184,20 @@ html.js .reveal {
 .orbit,.gradient-text,.floating-chip,.scroll-cue i{animation:none}
 @media (prefers-reduced-motion:reduce){html.js .reveal{opacity:1;transform:none;transition:none}.moment-image-button img,.moment-slide{transition:none}}
 @media (max-width:767px){.marquee-track{animation:none}.hero-visual{perspective:none}.hero-card,.project-feature{transform:none!important}.moments-stage{box-shadow:none}}
+
+/* Responsive layout and readability corrections (2026-11-30) */
+html,body{max-width:100%;overflow-x:clip}
+html[data-theme="light"] .hero-title,html[data-theme="light"] .hero-copy .hero-title{color:#111827;opacity:1}
+html[data-theme="light"] .gradient-text{background:linear-gradient(115deg,#6335d7,#175bd8);background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+html[data-theme="light"] .hero-deck{color:#48566c}
+.project-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.project-card{padding:22px;min-width:0;display:flex;flex-direction:column;align-items:flex-start}
+.project-card-icon{margin:15px 0 8px;font-size:27px}
+.project-card h3{font-size:21px;line-height:1.2}
+.project-card p{font-size:13px;line-height:1.55;margin:9px 0 14px}
+.project-card .tag-row{margin-top:auto;gap:6px;flex-wrap:wrap}
+.project-card .text-link{margin-top:15px}
+#themeButton{min-width:105px;max-width:125px;color:var(--text);background:var(--surface);font-size:12px}
+@media(max-width:900px){.desktop-nav{display:none!important}.nav-inner{gap:10px}.nav-actions{margin-left:auto}.mobile-menu{box-sizing:border-box;width:100%;padding-left:14px;padding-right:14px}.mobile-menu.open{padding-left:20px;padding-right:20px}.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.hero{padding-top:90px;padding-bottom:32px}.hero-title{font-size:clamp(37px,10vw,49px);line-height:1.08;overflow-wrap:normal}.hero-grid{gap:24px}.hero-visual{min-height:0}.hero-card{max-width:100%}.section{padding:58px 0}.project-grid{grid-template-columns:1fr;gap:12px}.project-card{padding:20px}.nav-actions{gap:6px}#themeButton{min-width:83px;max-width:95px;padding:0 5px}.hero-deck{font-size:15px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
